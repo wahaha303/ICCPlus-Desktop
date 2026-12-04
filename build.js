@@ -38,8 +38,7 @@ module.exports = {
 			{
 				target: 'nsis',
 				arch: [
-					'x64',
-					'ia32'
+					'x64'
 				]
 			}
 		]
